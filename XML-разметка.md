@@ -1,3 +1,7 @@
+Дополнительная конфигурация производится через XML разметку в [Zabbix Action](https://www.zabbix.com/documentation/current/manual/config/notifications/action).
+
+Также разберем эти параметры:
+
 |Имя|Аргумент(ы)|Описание|По умолчанию|
 |---|-----------|--------|------------|
 |```<messages></messages>```|string||<a href="https://github.com/xxsokolov/Zabbix-Notification-Telegram/blob/master/actions.example#L4" target="_blank">Default</a>|
